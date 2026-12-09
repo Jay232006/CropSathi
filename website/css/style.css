@@ -1,0 +1,180 @@
+:root {
+  color-scheme: light;
+  --color-ink: #20352c;
+  --color-muted: #596c61;
+  --color-green: #236b45;
+  --color-green-dark: #174b31;
+  --color-surface: #ffffff;
+  --color-background: #f3f7f2;
+  --color-border: #dce7dc;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-ink);
+  line-height: 1.6;
+}
+
+a {
+  color: var(--color-green-dark);
+}
+
+a:hover {
+  color: var(--color-green);
+}
+
+.site-header {
+  align-items: center;
+  background: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem max(1.25rem, calc((100% - 1120px) / 2));
+}
+
+.brand {
+  color: var(--color-green-dark);
+  font-size: 1.25rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.site-nav {
+  display: flex;
+  gap: 1.25rem;
+}
+
+.site-nav a {
+  text-decoration: none;
+}
+
+.site-nav a[aria-current="page"] {
+  color: var(--color-green-dark);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 0.3rem;
+}
+
+.nav-toggle {
+  display: none;
+}
+
+main {
+  margin: 0 auto;
+  max-width: 1120px;
+  padding: 2rem 1.25rem 4rem;
+}
+
+.hero {
+  background: linear-gradient(135deg, #e1efdf, #f8fbf6);
+  border: 1px solid var(--color-border);
+  border-radius: 1.25rem;
+  margin-top: 1.5rem;
+  padding: clamp(2rem, 7vw, 5rem);
+}
+
+.hero h1 {
+  font-size: clamp(2.25rem, 6vw, 4rem);
+  line-height: 1.1;
+  margin: 0.5rem 0 1rem;
+  max-width: 760px;
+}
+
+.hero > p:not(.eyebrow) {
+  color: var(--color-muted);
+  font-size: 1.125rem;
+  max-width: 680px;
+}
+
+.eyebrow {
+  color: var(--color-green);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.button {
+  background: var(--color-green);
+  border-radius: 0.5rem;
+  color: #ffffff;
+  display: inline-block;
+  font-weight: 700;
+  margin-top: 0.75rem;
+  padding: 0.7rem 1rem;
+  text-decoration: none;
+}
+
+.button:hover {
+  background: var(--color-green-dark);
+  color: #ffffff;
+}
+
+.content-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  margin-top: 1.5rem;
+}
+
+.card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 0.75rem;
+  padding: 1.25rem;
+}
+
+.card h2 {
+  font-size: 1.15rem;
+  margin-top: 0;
+}
+
+.card p {
+  color: var(--color-muted);
+}
+
+.site-footer {
+  border-top: 1px solid var(--color-border);
+  color: var(--color-muted);
+  padding: 1rem 1.25rem;
+  text-align: center;
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+@media (max-width: 700px) {
+  .site-header {
+    flex-wrap: wrap;
+    gap: 0.75rem;
+  }
+
+  .nav-toggle {
+    background: transparent;
+    border: 1px solid var(--color-border);
+    border-radius: 0.4rem;
+    color: var(--color-ink);
+    display: block;
+    font: inherit;
+    padding: 0.35rem 0.65rem;
+  }
+
+  .site-nav {
+    display: none;
+    flex-basis: 100%;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 0.5rem 0;
+  }
+
+  .site-nav.is-open {
+    display: flex;
+  }
+}

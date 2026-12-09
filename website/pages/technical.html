@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Technical overview of the CropSathi project.">
+  <title>Technical | CropSathi</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/pages.css">
+  <script src="../js/navigation.js" defer></script>
+  <script src="../js/main.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="../index.html">CropSathi</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">Menu</button>
+    <nav id="primary-navigation" class="site-nav" aria-label="Main navigation">
+      <a href="../index.html">Home</a>
+      <a href="technical.html">Technical</a>
+      <a href="datasets.html">Datasets</a>
+      <a href="experiments.html">Experiments</a>
+      <a href="demo.html">Demo</a>
+    </nav>
+  </header>
+  <main class="page-content">
+    <p class="eyebrow">Project overview</p>
+    <h1>Technical approach</h1>
+    <p>CropSathi is organized as a Python project with an application entry point and reusable model and image-processing modules.</p>
+    <div class="content-grid">
+      <article class="card">
+        <h2>Image workflow</h2>
+        <p>Preprocessing, prediction, and quality checks are maintained in the project source modules.</p>
+      </article>
+      <article class="card">
+        <h2>Model evaluation</h2>
+        <p>Evaluation and calibration utilities support assessing model behavior and results.</p>
+      </article>
+      <article class="card">
+        <h2>Project structure</h2>
+        <p>The Python application is in <code>app/</code>; supporting code is in <code>src/</code>, with notebooks and results kept separately.</p>
+      </article>
+    </div>
+  </main>
+  <footer class="site-footer"><p>&copy; <span data-current-year></span> CropSathi</p></footer>
+</body>
+</html>
