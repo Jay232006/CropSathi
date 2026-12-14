@@ -1,0 +1,995 @@
+/* CropSathi — Modern Classic Agricultural Technology
+   Palette, typography and spacing follow the UI/UX brief.            */
+
+:root {
+  --cs-forest: #174D32;
+  --cs-leaf: #39864A;
+  --cs-accent: #78A942;
+  --cs-ivory: #F8F7F0;
+  --cs-white: #FFFFFF;
+  --cs-sage: #EDF3E8;
+  --cs-ink: #252B26;
+  --cs-muted: #68736B;
+  --cs-line: #DFE7DD;
+  --cs-amber: #D69A35;
+  --cs-red: #C65348;
+
+  --cs-radius: 12px;
+  --cs-radius-lg: 16px;
+  --cs-radius-sm: 10px;
+
+  --cs-shadow-sm: 0 1px 2px rgba(23, 77, 50, 0.05);
+  --cs-shadow-md: 0 10px 24px -16px rgba(23, 77, 50, 0.22);
+
+  --cs-serif: "DM Serif Display", "Noto Serif Devanagari", Georgia, serif;
+  --cs-sans: "Inter", "Noto Sans Devanagari", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+/* ---------------- Base ---------------- */
+html, body, [class*="css"], .stApp {
+  font-family: var(--cs-sans);
+  color: var(--cs-ink);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+.stApp {
+  background: var(--cs-ivory);
+}
+
+::selection {
+  background: #D7E8CE;
+  color: var(--cs-forest);
+}
+
+h1, h2, h3, .cs-section-title, .cs-banner h2, .cs-hero h1 {
+  font-family: var(--cs-serif);
+  font-weight: 400;
+  letter-spacing: -0.01em;
+}
+
+p, span, li, label, div {
+  font-family: var(--cs-sans);
+}
+
+/* Hide Streamlit chrome (including the sidebar and its expand/collapse controls) */
+#MainMenu, footer, [data-testid="stToolbar"], [data-testid="stDecoration"],
+[data-testid="stHeader"], [data-testid="stStatusWidget"],
+[data-testid="stSidebar"], [data-testid="stSidebarContent"],
+[data-testid="stSidebarHeader"], [data-testid="stSidebarNav"],
+[data-testid="stSidebarResizeHandle"],
+[data-testid="stSidebarCollapseButton"], [data-testid="stExpandSidebarButton"],
+[data-testid="stSidebarCollapsedControl"] {
+  display: none !important;
+  visibility: hidden !important;
+  width: 0 !important;
+  min-width: 0 !important;
+}
+
+.block-container {
+  max-width: 1180px;
+  padding-top: 1.1rem;
+  padding-bottom: 2.5rem;
+}
+
+/* ---------------- Navbar ---------------- */
+.st-key-csheader {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  margin: -1.1rem 0 1.4rem;
+  padding: 0.85rem 0 0.7rem;
+  background: rgba(248, 247, 240, 0.94);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--cs-line);
+}
+
+.cs-navbrand {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  width: fit-content;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.cs-navbrand:hover span {
+  color: var(--cs-leaf);
+}
+
+.cs-navbrand svg {
+  width: 36px;
+  height: 36px;
+  flex: 0 0 auto;
+}
+
+.cs-navbrand span {
+  font-family: var(--cs-serif);
+  font-size: 1.45rem;
+  color: var(--cs-forest);
+  letter-spacing: -0.01em;
+}
+
+/* language + nav item sizing */
+.st-key-csnav [data-testid="stHorizontalBlock"] {
+  flex-wrap: wrap;
+  gap: 1.25rem;
+}
+
+.st-key-cslang [data-testid="stHorizontalBlock"] {
+  flex-wrap: wrap;
+  gap: 0.9rem;
+}
+
+/* nav entries sit in the top-right corner: Home · Model · About */
+.st-key-csnav [data-testid="stHorizontalBlock"] {
+  justify-content: flex-end;
+}
+
+.st-key-cslang [data-testid="stHorizontalBlock"] {
+  justify-content: flex-end;
+}
+
+.st-key-csnav [data-testid="stHorizontalBlock"] > [data-testid="stColumn"],
+.st-key-csnav [data-testid="stHorizontalBlock"] > [data-testid="column"],
+.st-key-cslang [data-testid="stHorizontalBlock"] > [data-testid="stColumn"],
+.st-key-cslang [data-testid="stHorizontalBlock"] > [data-testid="column"] {
+  flex: 0 0 auto !important;
+  width: auto !important;
+  min-width: 0 !important;
+}
+
+/* nav links: quiet pills, selected one is highlighted */
+.st-key-csnav div[data-testid="stButton"] > button {
+  background: transparent;
+  border: 1px solid transparent;
+  box-shadow: none;
+  color: var(--cs-muted);
+  font-family: var(--cs-sans);
+  font-size: 0.9rem;
+  font-weight: 500;
+  padding: 0.3rem 0.72rem;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.st-key-csnav div[data-testid="stButton"] > button:hover {
+  color: var(--cs-forest);
+  background: var(--cs-sage);
+}
+
+.st-key-csnav div[data-testid="stButton"] > button[data-testid="stBaseButton-primary"],
+.st-key-csnav div[data-testid="stButton"] > button[data-testid="stBaseButton-primary"]:hover,
+.st-key-csnav div[data-testid="stButton"] > button[data-testid="stBaseButton-primary"]:focus {
+  background: var(--cs-forest);
+  border-color: var(--cs-forest);
+  box-shadow: none;
+  color: var(--cs-white);
+  font-weight: 600;
+}
+
+/* top-level popover entries (Model / About): same look as other nav pills */
+.st-key-csnav [data-testid="stPopoverButton"] {
+  background: transparent;
+  border: 1px solid transparent;
+  box-shadow: none;
+  color: var(--cs-muted);
+  font-family: var(--cs-sans);
+  font-size: 0.9rem;
+  font-weight: 500;
+  padding: 0.3rem 0.72rem;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+/* no dropdown chevron on the top-level entries */
+.st-key-csnav [data-testid="stPopoverButton"] [aria-hidden="true"] {
+  display: none;
+}
+
+.st-key-csnav [data-testid="stPopoverButton"]:hover,
+.st-key-csnav [data-testid="stPopoverButton"][aria-expanded="true"] {
+  color: var(--cs-forest);
+  background: var(--cs-sage);
+}
+
+.st-key-csnav_model_active [data-testid="stPopoverButton"],
+.st-key-csnav_model_active [data-testid="stPopoverButton"]:hover,
+.st-key-csnav_about_active [data-testid="stPopoverButton"],
+.st-key-csnav_about_active [data-testid="stPopoverButton"]:hover {
+  background: var(--cs-forest);
+  border-color: var(--cs-forest);
+  color: var(--cs-white);
+  font-weight: 600;
+}
+
+/* sub-window opened by Model / About — no outlined container, just the options */
+[data-testid="stPopoverBody"] {
+  background: var(--cs-white);
+  border: none !important;
+  outline: none !important;
+  border-radius: var(--cs-radius);
+  box-shadow: 0 18px 36px -24px rgba(23, 77, 50, 0.45);
+  padding: 0.3rem 0.35rem;
+  min-width: 10.5rem;
+}
+
+[data-testid="stPopoverBody"] [data-testid="stVerticalBlock"] {
+  gap: 0.1rem;
+}
+
+/* sub-options: plain underlined text, no box and no outline */
+[data-testid="stPopoverBody"] div[data-testid="stButton"] > button {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  outline: none !important;
+  color: var(--cs-leaf);
+  text-decoration: underline;
+  text-decoration-color: rgba(57, 134, 74, 0.45);
+  text-underline-offset: 3px;
+  font-family: var(--cs-sans);
+  font-size: 0.9rem;
+  font-weight: 500;
+  padding: 0.32rem 0.5rem;
+  border-radius: 6px;
+  justify-content: flex-start;
+  text-align: left;
+  width: 100%;
+  white-space: nowrap;
+}
+
+[data-testid="stPopoverBody"] div[data-testid="stButton"] > button:hover,
+[data-testid="stPopoverBody"] div[data-testid="stButton"] > button:focus-visible {
+  background: var(--cs-sage) !important;
+  border: none !important;
+  outline: none !important;
+  color: var(--cs-forest);
+  text-decoration-color: var(--cs-forest);
+}
+
+/* language: small segmented control */
+.st-key-cslang div[data-testid="stButton"] > button {
+  background: transparent;
+  border: 1px solid transparent;
+  box-shadow: none;
+  color: var(--cs-muted);
+  font-size: 0.82rem;
+  font-weight: 500;
+  padding: 0.18rem 0.55rem;
+  white-space: nowrap;
+}
+
+.st-key-cslang div[data-testid="stButton"] > button:hover {
+  color: var(--cs-forest);
+  border-color: var(--cs-line);
+}
+
+.st-key-cslang div[data-testid="stButton"] > button[data-testid="stBaseButton-primary"],
+.st-key-cslang div[data-testid="stButton"] > button[data-testid="stBaseButton-primary"]:hover,
+.st-key-cslang div[data-testid="stButton"] > button[data-testid="stBaseButton-primary"]:focus {
+  background: var(--cs-forest);
+  border-color: var(--cs-forest);
+  color: var(--cs-white);
+  font-weight: 600;
+}
+
+/* ---------------- Buttons ---------------- */
+div[data-testid="stButton"] > button,
+div[data-testid="stDownloadButton"] > button {
+  font-family: var(--cs-sans);
+  font-size: 0.92rem;
+  font-weight: 500;
+  border-radius: var(--cs-radius-sm);
+  padding: 0.5rem 1.1rem;
+  transition: background 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+}
+
+div[data-testid="stButton"] > button[data-testid="stBaseButton-primary"] {
+  background: var(--cs-forest);
+  border: 1px solid var(--cs-forest);
+  color: var(--cs-white);
+  box-shadow: var(--cs-shadow-sm);
+}
+
+div[data-testid="stButton"] > button[data-testid="stBaseButton-primary"]:hover {
+  background: #123C27;
+  border-color: #123C27;
+  color: var(--cs-white);
+}
+
+div[data-testid="stButton"] > button[data-testid="stBaseButton-secondary"] {
+  background: var(--cs-white);
+  border: 1px solid var(--cs-line);
+  color: var(--cs-forest);
+}
+
+div[data-testid="stButton"] > button[data-testid="stBaseButton-secondary"]:hover {
+  border-color: var(--cs-leaf);
+  color: var(--cs-forest);
+}
+
+/* ---------------- Hero ---------------- */
+.cs-hero {
+  padding: 0.4rem 0 0.6rem;
+}
+
+.cs-eyebrow {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--cs-leaf);
+  margin-bottom: 0.7rem;
+}
+
+.cs-hero h1 {
+  font-size: 2.7rem;
+  line-height: 1.1;
+  color: var(--cs-forest);
+  margin: 0 0 0.9rem;
+}
+
+.cs-hero p {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: var(--cs-muted);
+  max-width: 34rem;
+}
+
+.cs-hero-media {
+  position: relative;
+  padding-bottom: 2.4rem;
+}
+
+.cs-hero-field {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: var(--cs-radius-lg);
+  border: 1px solid var(--cs-line);
+  box-shadow: var(--cs-shadow-md);
+  display: block;
+}
+
+.cs-hero-leaf {
+  position: absolute;
+  right: -0.4rem;
+  bottom: 0;
+  width: 44%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: var(--cs-radius);
+  border: 4px solid var(--cs-white);
+  box-shadow: var(--cs-shadow-md);
+}
+
+.cs-hero-badge {
+  position: absolute;
+  left: 0.9rem;
+  bottom: 0.2rem;
+  background: var(--cs-white);
+  border: 1px solid var(--cs-line);
+  border-radius: var(--cs-radius-sm);
+  padding: 0.45rem 0.8rem;
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--cs-forest);
+  box-shadow: var(--cs-shadow-sm);
+}
+
+/* ---------------- Buttons ---------------- */
+div[data-testid="stButton"] > button {
+  border-radius: 10px;
+  border: 1px solid var(--cs-line);
+  background: var(--cs-white);
+  color: var(--cs-forest);
+  font-family: var(--cs-sans);
+  font-size: 0.9rem;
+  font-weight: 600;
+  padding: 0.5rem 1.15rem;
+  box-shadow: var(--cs-shadow-sm);
+  transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+div[data-testid="stButton"] > button:hover,
+div[data-testid="stButton"] > button:focus-visible {
+  background: var(--cs-sage);
+  border-color: var(--cs-leaf);
+  color: var(--cs-forest);
+}
+
+div[data-testid="stButton"] > button[data-testid="stBaseButton-primary"] {
+  background: var(--cs-forest);
+  border-color: var(--cs-forest);
+  color: var(--cs-white);
+}
+
+div[data-testid="stButton"] > button[data-testid="stBaseButton-primary"]:hover {
+  background: #1E6440;
+  border-color: #1E6440;
+  color: var(--cs-white);
+}
+
+div[data-testid="stButton"] > button:focus-visible,
+div[data-testid="stButton"] > button[data-testid="stBaseButton-primary"]:focus-visible {
+  outline: 2px solid var(--cs-accent);
+  outline-offset: 2px;
+  box-shadow: none;
+}
+
+/* ---------------- Section headings ---------------- */
+.cs-section-title {
+  font-size: 1.85rem;
+  color: var(--cs-forest);
+  margin: 2.5rem 0 0.4rem;
+  padding-bottom: 0.55rem;
+  border-bottom: 1px solid var(--cs-line);
+}
+
+.cs-lead {
+  color: var(--cs-muted);
+  font-size: 1rem;
+  line-height: 1.7;
+  margin-bottom: 1.2rem;
+  max-width: 46rem;
+}
+
+/* ---------------- Page banner (inner pages) ---------------- */
+.cs-banner {
+  margin: 0.2rem 0 1.5rem;
+  padding: 1.5rem 1.6rem 1.45rem;
+  border-radius: var(--cs-radius);
+  background: var(--cs-white);
+  border: 1px solid var(--cs-line);
+  border-left: 4px solid var(--cs-leaf);
+  box-shadow: var(--cs-shadow-sm);
+}
+
+.cs-banner h2 {
+  margin: 0;
+  font-size: 1.7rem;
+  color: var(--cs-forest);
+}
+
+.cs-banner p {
+  margin: 0.3rem 0 0;
+  color: var(--cs-muted);
+  font-size: 0.98rem;
+  line-height: 1.6;
+  max-width: 50rem;
+}
+
+/* ---------------- Cards ---------------- */
+.cs-card, .cs-crop, .cs-step, .cs-feature {
+  background: var(--cs-white);
+  border: 1px solid var(--cs-line);
+  border-radius: var(--cs-radius);
+  padding: 1.15rem 1.2rem;
+  box-shadow: var(--cs-shadow-sm);
+  height: 100%;
+  transition: border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.cs-card:hover, .cs-crop:hover, .cs-step:hover, .cs-feature:hover {
+  border-color: #CBDCC9;
+  box-shadow: var(--cs-shadow-md);
+}
+
+.cs-card strong, .cs-crop strong, .cs-step strong, .cs-feature strong {
+  display: block;
+  font-family: var(--cs-serif);
+  font-size: 1.12rem;
+  color: var(--cs-forest);
+  margin-bottom: 0.35rem;
+}
+
+.cs-card p, .cs-crop span, .cs-step span, .cs-feature span {
+  color: var(--cs-muted);
+  font-size: 0.92rem;
+  line-height: 1.65;
+  margin: 0;
+}
+
+/* ---------------- Step flow ---------------- */
+.cs-flow {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 1.1rem;
+  margin-bottom: 0.4rem;
+}
+
+.cs-flowstep {
+  position: relative;
+}
+
+.cs-flowstep:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  top: 1.05rem;
+  right: -0.72rem;
+  width: 0.42rem;
+  height: 2px;
+  background: var(--cs-line);
+}
+
+.cs-flownum {
+  width: 2.1rem;
+  height: 2.1rem;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: var(--cs-forest);
+  color: var(--cs-white);
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 0.7rem;
+}
+
+.cs-flowstep h4 {
+  font-family: var(--cs-serif);
+  font-size: 1.05rem;
+  color: var(--cs-forest);
+  margin: 0 0 0.3rem;
+  font-weight: 400;
+}
+
+.cs-flowstep p {
+  color: var(--cs-muted);
+  font-size: 0.9rem;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* numbered step card variant (How It Works page) */
+.cs-step {
+  position: relative;
+}
+
+.cs-step em {
+  display: grid;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  background: var(--cs-sage);
+  color: var(--cs-forest);
+  font-style: normal;
+  font-weight: 600;
+  font-size: 0.85rem;
+  margin-bottom: 0.7rem;
+}
+
+/* ---------------- Crop cards ---------------- */
+.cs-cropgrid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 1rem;
+}
+
+.cs-cropcard {
+  background: var(--cs-white);
+  border: 1px solid var(--cs-line);
+  border-radius: var(--cs-radius);
+  overflow: hidden;
+  box-shadow: var(--cs-shadow-sm);
+  transition: border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.cs-cropcard:hover {
+  border-color: #CBDCC9;
+  box-shadow: var(--cs-shadow-md);
+}
+
+.cs-cropcard img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  display: block;
+}
+
+.cs-cropname {
+  padding: 0.7rem 0.8rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--cs-forest);
+  text-align: center;
+}
+
+/* ---------------- Feature grid ---------------- */
+.cs-grid3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.cs-grid2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+/* ---------------- Stats ---------------- */
+.cs-statband {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  margin: 1.6rem 0 0.6rem;
+  padding: 1.3rem 1.4rem;
+  background: var(--cs-white);
+  border: 1px solid var(--cs-line);
+  border-radius: var(--cs-radius);
+}
+
+.cs-stat b {
+  display: block;
+  font-family: var(--cs-serif);
+  font-size: 2rem;
+  color: var(--cs-forest);
+  line-height: 1.1;
+}
+
+.cs-stat span {
+  color: var(--cs-muted);
+  font-size: 0.85rem;
+}
+
+/* ---------------- Note / warning ---------------- */
+.cs-note {
+  background: #FCF7EA;
+  border: 1px solid #EFE0BE;
+  border-left: 4px solid var(--cs-amber);
+  border-radius: var(--cs-radius);
+  padding: 1rem 1.15rem;
+  margin: 1.3rem 0;
+}
+
+.cs-note strong {
+  display: block;
+  font-family: var(--cs-serif);
+  font-size: 1.1rem;
+  color: #8A5F12;
+  margin-bottom: 0.3rem;
+  font-weight: 400;
+}
+
+.cs-note p {
+  margin: 0;
+  color: #6E5A2C;
+  font-size: 0.9rem;
+  line-height: 1.65;
+}
+
+/* ---------------- Result states ---------------- */
+.cs-result {
+  border-radius: var(--cs-radius);
+  padding: 1.1rem 1.2rem;
+  margin-bottom: 1rem;
+  border: 1px solid var(--cs-line);
+  border-left-width: 4px;
+  background: var(--cs-white);
+}
+
+.cs-result h3 {
+  margin: 0 0 0.3rem;
+  font-size: 1.25rem;
+  color: var(--cs-forest);
+}
+
+.cs-result p {
+  margin: 0;
+  color: var(--cs-muted);
+  font-size: 0.92rem;
+  line-height: 1.6;
+}
+
+.cs-result.good {
+  background: #F1F8EF;
+  border-left-color: var(--cs-leaf);
+}
+
+.cs-result.warn {
+  background: #FCF7EA;
+  border-left-color: var(--cs-amber);
+}
+
+.cs-result.stop, .cs-result.mismatch {
+  background: #FBF0EE;
+  border-left-color: var(--cs-red);
+}
+
+/* ---------------- Pipeline stages ---------------- */
+.cs-stages {
+  display: grid;
+  gap: 0.6rem;
+  margin: 0 0 0.4rem;
+}
+
+.cs-stage {
+  background: var(--cs-white);
+  border: 1px solid var(--cs-line);
+  border-left: 4px solid var(--cs-line);
+  border-radius: var(--cs-radius);
+  padding: 0.7rem 0.9rem;
+}
+
+.cs-stage-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+}
+
+.cs-stage-name {
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.94rem;
+  font-weight: 600;
+  color: var(--cs-ink);
+}
+
+.cs-stage-num {
+  display: inline-grid;
+  place-items: center;
+  width: 1.4rem;
+  height: 1.4rem;
+  margin-right: 0.6rem;
+  border-radius: 50%;
+  background: var(--cs-sage);
+  border: 1px solid var(--cs-line);
+  color: var(--cs-forest);
+  font-size: 0.72rem;
+  font-weight: 600;
+}
+
+.cs-stage-detail {
+  margin: 0.3rem 0 0;
+  color: var(--cs-muted);
+  font-size: 0.86rem;
+  line-height: 1.55;
+}
+
+.cs-badge {
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 0.15rem 0.6rem;
+  white-space: nowrap;
+}
+
+.cs-stage.cs-s-pass { border-left-color: var(--cs-leaf); }
+.cs-stage.cs-s-pass .cs-badge { background: #E7F3E2; color: #2F6B33; }
+
+.cs-stage.cs-s-warn,
+.cs-stage.cs-s-missing { border-left-color: var(--cs-amber); }
+.cs-stage.cs-s-warn .cs-badge,
+.cs-stage.cs-s-missing .cs-badge { background: #FBF0D8; color: #8A5F12; }
+
+.cs-stage.cs-s-stop { border-left-color: var(--cs-red); }
+.cs-stage.cs-s-stop .cs-badge { background: #F7E3E0; color: #9A3B30; }
+
+.cs-stage.cs-s-derived { border-left-color: var(--cs-accent); }
+.cs-stage.cs-s-derived .cs-badge { background: #EAF3E0; color: #3D6B24; }
+
+.cs-stage.cs-s-skip { opacity: 0.72; }
+.cs-stage.cs-s-skip .cs-badge { background: var(--cs-sage); color: var(--cs-muted); }
+
+/* ---------------- CTA band ---------------- */
+.st-key-cscta {
+  margin: 2.6rem 0 0;
+  padding: 2.2rem 2rem;
+  border-radius: var(--cs-radius);
+  background: var(--cs-forest);
+}
+
+.st-key-cscta h3 {
+  font-family: var(--cs-serif);
+  font-size: 1.95rem;
+  color: var(--cs-white);
+  margin: 0 0 0.45rem;
+  font-weight: 400;
+}
+
+.st-key-cscta p {
+  color: #CFE3D4;
+  font-size: 0.98rem;
+  line-height: 1.65;
+  margin: 0 0 1.2rem;
+  max-width: 46rem;
+}
+
+.st-key-cscta div[data-testid="stButton"] > button {
+  background: var(--cs-white);
+  border-color: var(--cs-white);
+  color: var(--cs-forest);
+  font-weight: 600;
+}
+
+.st-key-cscta div[data-testid="stButton"] > button:hover {
+  background: var(--cs-sage);
+  border-color: var(--cs-sage);
+  color: var(--cs-forest);
+}
+
+/* ---------------- Table ---------------- */
+.cs-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--cs-white);
+  border: 1px solid var(--cs-line);
+  border-radius: var(--cs-radius);
+  overflow: hidden;
+  font-size: 0.92rem;
+}
+
+.cs-table td {
+  padding: 0.7rem 1rem;
+  border-bottom: 1px solid var(--cs-line);
+  color: var(--cs-ink);
+}
+
+.cs-table tr:last-child td {
+  border-bottom: none;
+}
+
+.cs-table td:first-child {
+  color: var(--cs-muted);
+  width: 34%;
+}
+
+/* ---------------- Footer ---------------- */
+.st-key-csfooter {
+  margin-top: 3rem;
+  border-top: 1px solid var(--cs-line);
+  padding-top: 1.6rem;
+}
+
+.cs-fbrand {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.7rem;
+}
+
+.cs-fbrand svg {
+  width: 34px;
+  height: 34px;
+  flex: 0 0 auto;
+}
+
+.cs-fbrand strong {
+  font-family: var(--cs-serif);
+  font-size: 1.2rem;
+  color: var(--cs-forest);
+  display: block;
+}
+
+.cs-fbrand p {
+  margin: 0.3rem 0 0;
+  color: var(--cs-muted);
+  font-size: 0.88rem;
+  line-height: 1.6;
+}
+
+.cs-fhead {
+  font-family: var(--cs-sans);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--cs-forest);
+  margin: 0 0 0.5rem;
+}
+
+.cs-flist {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.7rem;
+  color: var(--cs-muted);
+  font-size: 0.88rem;
+  margin-bottom: 1rem;
+}
+
+.st-key-csfooter div[data-testid="stButton"] > button {
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  color: var(--cs-muted);
+  font-size: 0.9rem;
+  padding: 0.12rem 0;
+  text-align: left;
+  justify-content: flex-start;
+}
+
+.st-key-csfooter div[data-testid="stButton"] > button:hover {
+  color: var(--cs-leaf);
+  background: transparent;
+}
+
+.cs-flegal {
+  margin-top: 1.2rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--cs-line);
+}
+
+.cs-flegal p {
+  color: var(--cs-muted);
+  font-size: 0.82rem;
+  line-height: 1.6;
+  margin: 0 0 0.35rem;
+}
+
+/* ---------------- Streamlit widgets ---------------- */
+[data-testid="stFileUploaderDropzone"] {
+  background: var(--cs-white);
+  border: 1px dashed #C4D6C2;
+  border-radius: var(--cs-radius);
+  padding: 1.4rem;
+}
+
+[data-testid="stFileUploaderDropzone"]:hover {
+  border-color: var(--cs-leaf);
+  background: #FCFDFA;
+}
+
+[data-testid="stMetric"] {
+  background: var(--cs-white);
+  border: 1px solid var(--cs-line);
+  border-radius: var(--cs-radius);
+  padding: 0.75rem 0.9rem;
+}
+
+[data-testid="stMetricValue"] {
+  font-family: var(--cs-serif);
+  font-size: 1.6rem;
+  color: var(--cs-forest);
+}
+
+[data-testid="stMetricLabel"] {
+  color: var(--cs-muted);
+}
+
+.stPlotlyChart,
+[data-testid="stDataFrame"],
+[data-testid="stTable"] {
+  border: 1px solid var(--cs-line);
+  border-radius: var(--cs-radius);
+  overflow: hidden;
+  background: var(--cs-white);
+}
+
+[data-testid="stImage"] img {
+  border-radius: var(--cs-radius);
+  border: 1px solid var(--cs-line);
+}
+
+[data-testid="stExpander"] {
+  border: 1px solid var(--cs-line);
+  border-radius: var(--cs-radius);
+  background: var(--cs-white);
+}
+
+[data-testid="stAlert"] {
+  border-radius: var(--cs-radius);
+  font-size: 0.9rem;
+}
+
+.stCaption, [data-testid="stCaptionContainer"] {
+  color: var(--cs-muted);
+}
+
+/* ---------------- Responsive ---------------- */
+@media (max-width: 1024px) {
+  .cs-hero h1 { font-size: 2.5rem; }
+  .cs-flow { grid-template-columns: repeat(2, 1fr); }
+  .cs-flowstep::after { display: none; }
+  .cs-cropgrid { grid-template-columns: repeat(3, 1fr); }
+  .cs-grid3 { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 740px) {
+  .cs-hero h1 { font-size: 2.05rem; }
+  .cs-flow, .cs-grid3, .cs-grid2, .cs-cropgrid { grid-template-columns: 1fr; }
+  .cs-statband { grid-template-columns: repeat(2, 1fr); }
+  .cs-hero-leaf { display: none; }
+}

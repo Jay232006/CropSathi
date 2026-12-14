@@ -1,0 +1,38 @@
+{
+  "disease_classes": [
+    "Apple Rust",
+    "Apple Scab",
+    "Corn Common Rust",
+    "Corn Gray Leaf Spot",
+    "Corn Northern Leaf Blight",
+    "Grape Black Rot",
+    "Potato Early Blight",
+    "Potato Late Blight",
+    "Tomato Bacterial Spot",
+    "Tomato Early Blight",
+    "Tomato Late Blight",
+    "Tomato Leaf Mold",
+    "Tomato Mosaic Virus",
+    "Tomato Septoria",
+    "Tomato Yellow Leaf Curl Virus",
+    "Healthy"
+  ],
+  "leaf_classes": ["Non-leaf", "Leaf"],
+  "crop_classes": ["Tomato", "Potato", "Corn", "Apple", "Grape"],
+  "crop_diseases": {
+    "Apple": ["Apple Rust", "Apple Scab"],
+    "Corn": ["Corn Common Rust", "Corn Gray Leaf Spot", "Corn Northern Leaf Blight"],
+    "Grape": ["Grape Black Rot"],
+    "Potato": ["Potato Early Blight", "Potato Late Blight"],
+    "Tomato": [
+      "Tomato Bacterial Spot",
+      "Tomato Early Blight",
+      "Tomato Late Blight",
+      "Tomato Leaf Mold",
+      "Tomato Mosaic Virus",
+      "Tomato Septoria",
+      "Tomato Yellow Leaf Curl Virus"
+    ]
+  },
+  "healthy_class": "Healthy"
+}

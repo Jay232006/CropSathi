@@ -1,0 +1,54 @@
+{
+  "disease_model": {
+    "selected_stage": "Stage 9",
+    "architecture": "MobileNetV3 Small",
+    "checkpoint": "cropsathi_final_selected_model.pth",
+    "validation": {
+      "accuracy": 0.6022,
+      "macro_f1": 0.5822,
+      "weighted_f1": 0.6125
+    },
+    "test": {
+      "accuracy": 0.4885,
+      "macro_precision": 0.5,
+      "macro_recall": 0.52,
+      "macro_f1": 0.48,
+      "weighted_precision": 0.56,
+      "weighted_recall": 0.49,
+      "weighted_f1": 0.49,
+      "images": 131
+    },
+    "per_class": [
+      {"disease": "Apple Rust", "precision": 0.5, "recall": 0.71, "f1": 0.59, "support": 7},
+      {"disease": "Apple Scab", "precision": 0.8, "recall": 0.44, "f1": 0.57, "support": 18},
+      {"disease": "Corn Common Rust", "precision": 0.8, "recall": 0.89, "f1": 0.84, "support": 9},
+      {"disease": "Corn Gray Leaf Spot", "precision": 0.75, "recall": 0.3, "f1": 0.43, "support": 10},
+      {"disease": "Corn Northern Leaf Blight", "precision": 0.58, "recall": 0.78, "f1": 0.67, "support": 9},
+      {"disease": "Grape Black Rot", "precision": 0.38, "recall": 0.75, "f1": 0.5, "support": 4},
+      {"disease": "Potato Early Blight", "precision": 0.75, "recall": 0.35, "f1": 0.48, "support": 17},
+      {"disease": "Potato Late Blight", "precision": 0.12, "recall": 0.2, "f1": 0.15, "support": 5},
+      {"disease": "Tomato Bacterial Spot", "precision": 0.22, "recall": 0.2, "f1": 0.21, "support": 10},
+      {"disease": "Tomato Early Blight", "precision": 0.33, "recall": 0.6, "f1": 0.43, "support": 5},
+      {"disease": "Tomato Late Blight", "precision": 0.5, "recall": 0.62, "f1": 0.56, "support": 8},
+      {"disease": "Tomato Leaf Mold", "precision": 0.5, "recall": 0.33, "f1": 0.4, "support": 9},
+      {"disease": "Tomato Mosaic Virus", "precision": 0.3, "recall": 0.6, "f1": 0.4, "support": 5},
+      {"disease": "Tomato Septoria", "precision": 0.18, "recall": 0.25, "f1": 0.21, "support": 8},
+      {"disease": "Tomato Yellow Leaf Curl Virus", "precision": 0.83, "recall": 0.71, "f1": 0.77, "support": 7}
+    ],
+    "confusion_matrix": null,
+    "notes": [
+      "Stage 9 is the selected model. Stage 10 had higher validation accuracy and lower test accuracy. Stage 11 did not establish a clear improvement over Stage 9.",
+      "The supplied per-class PlantDoc test report covers these 15 disease classes. Their support values sum to 131, the size of the PlantDoc test split. A Healthy row was not included in that report.",
+      "A confusion matrix was not included with the supplied Stage 9 report, so this page does not display one.",
+      "Test-set class counts are small, so individual class scores move when only a few images change.",
+      "Performance on new field photographs can be lower or different from these figures."
+    ]
+  },
+  "leaf_model": {
+    "architecture": "MobileNetV3 Small",
+    "checkpoint": "cropsathi_leaf_model.pth",
+    "validation_accuracy": 0.9972,
+    "real_world_test_accuracy": 0.975,
+    "approximate": true
+  }
+}

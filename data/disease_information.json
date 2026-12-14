@@ -1,0 +1,130 @@
+{
+  "Apple Rust": {
+    "crop": "Apple",
+    "summary": {
+      "en": "Apple rust often shows orange or rust-coloured spots on the leaf. It is a fungal disease. Similar marks can have other causes.",
+      "hi": "सेब के रस्ट में पत्ती पर अक्सर नारंगी या जंग जैसे धब्बे दिखते हैं। यह एक फफूंद रोग है। मिलते-जुलते निशान किसी और कारण से भी हो सकते हैं।",
+      "mr": "सफरचंदाच्या रस्टमध्ये पानावर अनेकदा नारंगी किंवा गंजासारखे डाग दिसतात. हा बुरशीजन्य रोग आहे. सारखे डाग इतर कारणांनीही येऊ शकतात."
+    }
+  },
+  "Apple Scab": {
+    "crop": "Apple",
+    "summary": {
+      "en": "Apple scab often shows olive-brown or dark scabby patches on the leaf. It is a fungal disease. A photograph alone cannot confirm it.",
+      "hi": "सेब की स्कैब में पत्ती पर अक्सर जैतूनी-भूरे या गहरे पपड़ीदार धब्बे दिखते हैं। यह एक फफूंद रोग है। केवल तस्वीर से इसकी पुष्टि नहीं हो सकती।",
+      "mr": "सफरचंद स्कॅबमध्ये पानावर अनेकदा ऑलिव्ह-तपकिरी किंवा गडद खरबरीत डाग दिसतात. हा बुरशीजन्य रोग आहे. केवळ फोटोवरून खात्री होत नाही."
+    }
+  },
+  "Corn Common Rust": {
+    "crop": "Corn",
+    "summary": {
+      "en": "Common rust of corn often shows small reddish-brown pustules on the leaf. It is a fungal disease. Several corn leaf spots can look alike.",
+      "hi": "मक्के के कॉमन रस्ट में पत्ती पर अक्सर छोटे लाल-भूरे फफोले दिखते हैं। यह एक फफूंद रोग है। मक्के के कई पत्ती धब्बे एक जैसे दिख सकते हैं।",
+      "mr": "मक्याच्या सामान्य रस्टमध्ये पानावर अनेकदा लहान लालसर-तपकिरी पुरळ दिसतात. हा बुरशीजन्य रोग आहे. मक्याचे अनेक पानडाग सारखे दिसू शकतात."
+    }
+  },
+  "Corn Gray Leaf Spot": {
+    "crop": "Corn",
+    "summary": {
+      "en": "Gray leaf spot often shows long rectangular gray-brown lesions along the leaf. It is a fungal disease and can resemble other corn blights.",
+      "hi": "ग्रे लीफ स्पॉट में पत्ती पर अक्सर लंबे आयताकार स्लेटी-भूरे धब्बे दिखते हैं। यह एक फफूंद रोग है और मक्के के अन्य झुलसा रोगों जैसा दिख सकता है।",
+      "mr": "ग्रे लीफ स्पॉटमध्ये पानावर अनेकदा लांब चौकोनी करडे-तपकिरी डाग दिसतात. हा बुरशीजन्य रोग आहे आणि मक्याच्या इतर करपा सारखा दिसू शकतो."
+    }
+  },
+  "Corn Northern Leaf Blight": {
+    "crop": "Corn",
+    "summary": {
+      "en": "Northern leaf blight often shows long cigar-shaped gray-green or tan lesions. It is a fungal disease. Other corn spots can look similar in a photograph.",
+      "hi": "नॉर्दर्न लीफ ब्लाइट में अक्सर लंबे सिगार जैसे स्लेटी-हरे या भूरे धब्बे दिखते हैं। यह एक फफूंद रोग है। तस्वीर में मक्के के अन्य धब्बे भी ऐसे दिख सकते हैं।",
+      "mr": "नॉर्दर्न लीफ ब्लाइटमध्ये अनेकदा लांब सिगारसारखे करडे-हिरवे किंवा तपकिरी डाग दिसतात. हा बुरशीजन्य रोग आहे. फोटोत मक्याचे इतर डागही तसे दिसू शकतात."
+    }
+  },
+  "Grape Black Rot": {
+    "crop": "Grape",
+    "summary": {
+      "en": "Grape black rot often shows brown leaf lesions with a darker border. Tiny black fruiting bodies may appear. A laboratory check is more reliable than a photograph.",
+      "hi": "अंगूर के ब्लैक रॉट में पत्ती पर अक्सर गहरे किनारे वाले भूरे धब्बे दिखते हैं। छोटे काले बिंदु भी दिख सकते हैं। प्रयोगशाला जाँच तस्वीर से अधिक भरोसेमंद है।",
+      "mr": "द्राक्ष ब्लॅक रॉटमध्ये पानावर अनेकदा गडद कडांचे तपकिरी डाग दिसतात. लहान काळे ठिपकेही दिसू शकतात. प्रयोगशाळेची तपासणी फोटोपेक्षा विश्वासार्ह आहे."
+    }
+  },
+  "Potato Early Blight": {
+    "crop": "Potato",
+    "summary": {
+      "en": "Potato early blight often shows dark spots with concentric rings, sometimes called target spots. It is a fungal disease and can look like other potato blights.",
+      "hi": "आलू के अर्ली ब्लाइट में अक्सर गोल छल्लों वाले गहरे धब्बे दिखते हैं। यह एक फफूंद रोग है और आलू के अन्य झुलसा रोग जैसा दिख सकता है।",
+      "mr": "बटाट्याच्या अर्ली ब्लाइटमध्ये अनेकदा वर्तुळाकार कड्यांचे गडद डाग दिसतात. हा बुरशीजन्य रोग आहे आणि बटाट्याच्या इतर करपासारखा दिसू शकतो."
+    }
+  },
+  "Potato Late Blight": {
+    "crop": "Potato",
+    "summary": {
+      "en": "Potato late blight often shows dark, water-soaked patches. In humid weather a pale mold may appear at the edge. It can spread quickly and should be checked by an expert.",
+      "hi": "आलू के लेट ब्लाइट में अक्सर गहरे, पानी से भीगे जैसे धब्बे दिखते हैं। नमी में किनारे पर हल्की फफूंद दिख सकती है। यह तेज़ी से फैल सकता है, इसलिए विशेषज्ञ से जाँच करवाएँ।",
+      "mr": "बटाट्याच्या लेट ब्लाइटमध्ये अनेकदा गडद, पाण्याने भिजल्यासारखे डाग दिसतात. दमट हवेत कडेला फिकट बुरशी दिसू शकते. हा लवकर पसरू शकतो, त्यामुळे तज्ञांकडून तपासणी करून घ्या."
+    }
+  },
+  "Tomato Bacterial Spot": {
+    "crop": "Tomato",
+    "summary": {
+      "en": "Bacterial spot often shows small dark spots on the leaf, sometimes with a yellow halo. It is caused by bacteria. Other tomato spots can look similar.",
+      "hi": "बैक्टीरियल स्पॉट में पत्ती पर अक्सर छोटे गहरे धब्बे दिखते हैं, कभी-कभी पीले घेरे के साथ। यह जीवाणु से होता है। टमाटर के अन्य धब्बे भी ऐसे दिख सकते हैं।",
+      "mr": "बॅक्टेरियल स्पॉटमध्ये पानावर अनेकदा लहान गडद डाग दिसतात, कधी पिवळ्या कडेसह. हा जिवाणूंमुळे होतो. टोमॅटोचे इतर डागही तसे दिसू शकतात."
+    }
+  },
+  "Tomato Early Blight": {
+    "crop": "Tomato",
+    "summary": {
+      "en": "Tomato early blight often shows dark spots with ring-like target patterns. It is a fungal disease. Several tomato leaf spots share this look.",
+      "hi": "टमाटर के अर्ली ब्लाइट में अक्सर छल्लेदार निशान वाले गहरे धब्बे दिखते हैं। यह एक फफूंद रोग है। टमाटर के कई पत्ती धब्बे ऐसे ही दिखते हैं।",
+      "mr": "टोमॅटो अर्ली ब्लाइटमध्ये अनेकदा वर्तुळाकार लक्ष्यसारखे गडद डाग दिसतात. हा बुरशीजन्य रोग आहे. टोमॅटोचे अनेक पानडाग तसे दिसतात."
+    }
+  },
+  "Tomato Late Blight": {
+    "crop": "Tomato",
+    "summary": {
+      "en": "Tomato late blight often shows large dark, water-soaked lesions. It is a serious disease and a photograph can be confused with other blights.",
+      "hi": "टमाटर के लेट ब्लाइट में अक्सर बड़े गहरे, पानी से भीगे जैसे धब्बे दिखते हैं। यह एक गंभीर रोग है और तस्वीर में अन्य झुलसा रोगों से भ्रम हो सकता है।",
+      "mr": "टोमॅटो लेट ब्लाइटमध्ये अनेकदा मोठे गडद, पाण्याने भिजल्यासारखे डाग दिसतात. हा गंभीर रोग आहे आणि फोटोत इतर करपांशी गोंधळ होऊ शकतो."
+    }
+  },
+  "Tomato Leaf Mold": {
+    "crop": "Tomato",
+    "summary": {
+      "en": "Leaf mold often shows yellow patches on the upper leaf surface and olive-gray mold underneath. It is a fungal disease, more common in humid conditions.",
+      "hi": "लीफ मोल्ड में पत्ती की ऊपरी सतह पर पीले धब्बे और नीचे जैतूनी-स्लेटी फफूंद दिख सकती है। यह एक फफूंद रोग है और नमी में अधिक होता है।",
+      "mr": "लीफ मोल्डमध्ये पानाच्या वरच्या बाजूला पिवळे डाग आणि खाली ऑलिव्ह-करडी बुरशी दिसू शकते. हा बुरशीजन्य रोग आहे आणि दमट स्थितीत अधिक दिसतो."
+    }
+  },
+  "Tomato Mosaic Virus": {
+    "crop": "Tomato",
+    "summary": {
+      "en": "Tomato mosaic virus often causes a light-and-dark green mottled pattern and sometimes distorted leaves. Viruses cannot be confirmed from one photograph.",
+      "hi": "टोमॅटो मोज़ेक वायरस में पत्ती पर अक्सर हरे रंग के हल्के-गहरे धब्बे और कभी-कभी मुड़ी हुई पत्ती दिखती है। एक तस्वीर से वायरस की पुष्टि नहीं हो सकती।",
+      "mr": "टोमॅटो मोझेक व्हायरसमध्ये पानावर अनेकदा फिकट-गडद हिरवा चित्तळ नमुना आणि कधी वाकडी पाने दिसतात. एका फोटोवरून व्हायरसची खात्री होत नाही."
+    }
+  },
+  "Tomato Septoria": {
+    "crop": "Tomato",
+    "summary": {
+      "en": "Septoria leaf spot often shows many small round spots with dark edges and paler centers. It is a fungal disease and looks like other tomato spots.",
+      "hi": "सेप्टोरिया में अक्सर गहरे किनारे और हल्के बीच वाले कई छोटे गोल धब्बे दिखते हैं। यह एक फफूंद रोग है और टमाटर के अन्य धब्बों जैसा दिखता है।",
+      "mr": "सेप्टोरियामध्ये अनेकदा गडद कडा आणि फिकट मध्य असलेले अनेक लहान गोल डाग दिसतात. हा बुरशीजन्य रोग आहे आणि टोमॅटोच्या इतर डागांसारखा दिसतो."
+    }
+  },
+  "Tomato Yellow Leaf Curl Virus": {
+    "crop": "Tomato",
+    "summary": {
+      "en": "Yellow leaf curl virus often shows upward curling and yellowing of leaves. A photograph cannot prove a virus infection.",
+      "hi": "येलो लीफ कर्ल वायरस में पत्तियाँ अक्सर ऊपर की ओर मुड़ती हैं और पीली पड़ती हैं। तस्वीर से वायरस संक्रमण सिद्ध नहीं होता।",
+      "mr": "यलो लीफ कर्ल व्हायरसमध्ये पाने अनेकदा वरच्या बाजूला वळतात आणि पिवळी पडतात. फोटोवरून व्हायरस संसर्ग सिद्ध होत नाही."
+    }
+  },
+  "Healthy": {
+    "crop": null,
+    "summary": {
+      "en": "No supported disease pattern stood out strongly enough to name a disease. The leaf can still have a problem that this model does not recognize.",
+      "hi": "समर्थित रोगों में कोई ऐसा पैटर्न स्पष्ट नहीं दिखा कि किसी रोग का नाम दिया जाए। इस मॉडल की पहचान से बाहर की समस्या फिर भी हो सकती है।",
+      "mr": "समर्थित रोगांमध्ये एखाद्या रोगाचे नाव देण्याइतका स्पष्ट नमुना दिसला नाही. या मॉडेलला ओळखता येत नाही अशी समस्या तरीही असू शकते."
+    }
+  }
+}

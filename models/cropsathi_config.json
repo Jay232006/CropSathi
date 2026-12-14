@@ -1,0 +1,57 @@
+{
+  "project": "CropSathi",
+  "architecture": "mobilenetv3_small_100",
+  "num_classes": 16,
+  "class_names": [
+    "Apple Rust",
+    "Apple Scab",
+    "Corn Common Rust",
+    "Corn Gray Leaf Spot",
+    "Corn Northern Leaf Blight",
+    "Grape Black Rot",
+    "Potato Early Blight",
+    "Potato Late Blight",
+    "Tomato Bacterial Spot",
+    "Tomato Early Blight",
+    "Tomato Late Blight",
+    "Tomato Leaf Mold",
+    "Tomato Mosaic Virus",
+    "Tomato Septoria",
+    "Tomato Yellow Leaf Curl Virus",
+    "Healthy"
+  ],
+  "confidence_threshold": 0.8,
+  "crop_confidence_threshold": 0.8,
+  "image_size": 224,
+  "preprocessing": {
+    "resize": [224, 224],
+    "mean": [0.485, 0.456, 0.406],
+    "std": [0.229, 0.224, 0.225],
+    "source": "Notebooks 01 and 04 use this Resize((224, 224)) and ImageNet normalization for both the leaf detector and the disease classifier. The two transforms were checked as identical in notebook 01."
+  },
+  "leaf_preprocessing": {
+    "resize": [224, 224],
+    "mean": [0.485, 0.456, 0.406],
+    "std": [0.229, 0.224, 0.225]
+  },
+  "quality": {
+    "blur_threshold": 100,
+    "brightness_min": 40,
+    "brightness_max": 240,
+    "min_width": 224,
+    "min_height": 224
+  },
+  "leaf_detector_classes": {
+    "0": "Non-leaf",
+    "1": "Leaf"
+  },
+  "disease_model_file": "cropsathi_final_selected_model.pth",
+  "leaf_model_file": "cropsathi_leaf_model.pth",
+  "crop_model_file": "crop_classifier.pth",
+  "selected_stage": "Stage 9",
+  "notes": {
+    "confidence_threshold": "Preliminary operating point of 0.80 from the existing pipeline configuration. It is configurable and has not been calibrated as a field reliability level.",
+    "crop_confidence_threshold": "Separate operating point for the crop identifier. It uses the same preliminary 0.80 value and is not a measured calibration of the crop model.",
+    "final_checkpoint": "cropsathi_final_selected_model.pth is the raw Stage 9 state dictionary exported in notebook 05. cropsathi_stage9_best.pth is the wrapped checkpoint of the same stage."
+  }
+}
